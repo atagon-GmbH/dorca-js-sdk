@@ -1,0 +1,30 @@
+{
+  "name": "dorca-js-sdk",
+  "version": "2.2.1811",
+  "type": "module",
+  "description": "This is the official js sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atagon-GmbH/dorca-js-sdk.git"
+  },
+  "homepage": "https://github.com/atagon-GmbH/dorca-js-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/atagon-GmbH/dorca-js-sdk/issues"
+  },
+  "main": "index.js",
+  "types": "./types/index.d.ts",
+  "scripts": {
+    "build:types": "tsc -p tsconfig.json"
+  },
+  "private": true,
+  "dependencies": {
+    "axios": "^1.21.1",
+    "axios-retry": "^4.5.0",
+    "glob": "^14.0.7",
+    "nanoid": "6.0.2",
+    "tar": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.3.0"
+  }
+}
