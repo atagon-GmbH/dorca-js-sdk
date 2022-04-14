@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "outDir": "./types",
+    "moduleResolution": "nodenext",
+    "target": "es2024",
+    "module": "nodenext",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "types": [
+      "node"
+    ],
+    "strict": false,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitAny": false,
+    "maxNodeModuleJsDepth": 0,
+    "allowSyntheticDefaultImports": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "skipLibCheck": true
+  },
+  "include": [
+    "/**/*",
+    "*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dockerImages",
+    "**/node_modules/*",
+    ".pnpm",
+    "**/*.test.js",
+    "types",
+    "SharedLibraries",
+    "Library",
+    "Tests",
+    "coverage",
+    "generated",
+    "storage",
+    "*/storage/*"
+  ]
+}
