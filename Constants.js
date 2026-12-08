@@ -6,8 +6,8 @@
  * atagon GmbH. https://www.atagon.com
  */
 
-export const backendURL = (typeof process !== "undefined" ? process.env?.BACKEND_URL : null) ?? "https://api.cloud.atagon.com"// "http://master.atagon.io" // http://127.0.0.1:3003
-export const frontendURL = (typeof process !== "undefined" ? process.env?.FRONTEND_URL : null) ?? "https://cloud.atagon.com"// "http://master.atagon.io"
+export const backendURL = (typeof process !== "undefined" ? process.env?.BACKEND_URL : null) ?? "https://api.dorca.dev"// "http://master.atagon.io" // http://127.0.0.1:3003
+export const frontendURL = (typeof process !== "undefined" ? process.env?.FRONTEND_URL : null) ?? "https://my.dorca.dev"// "http://master.atagon.io"
 
 
 // BACKEND_URL=http://127.0.0.1:3003 cloud d
