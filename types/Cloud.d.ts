@@ -34,5 +34,6 @@ declare const Cloud: (accessToken: any, apiEndpoint?: string) => {
     cloudStatus: () => Promise<any>;
     getUploadURL: () => Promise<any>;
     checkToken: () => Promise<any>;
+    getProfile: () => Promise<any>;
 };
 export default Cloud;

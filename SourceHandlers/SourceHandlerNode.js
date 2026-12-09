@@ -17,7 +17,7 @@ import {Errors} from "../Helpers/LocalLogger.js";
 import Log from "../Helpers/Log.js";
 import {backendURL} from "../Constants.js";
 
-const paths = envPaths('atagon-cloud-sdk');
+const paths = envPaths('dorca-cloud-sdk');
 
 const SourceHandlerNode = function (accessToken, apiEndpoint = backendURL) {
     const api = createApi(accessToken, apiEndpoint)

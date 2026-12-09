@@ -28,6 +28,7 @@ client.interceptors.response.use((response) => {
 });
 
 axiosRetry(client, {
+    shouldResetTimeout: true,
     retryCondition: (error) => error?.code === "ERR_API_SUCCESS_FALSE"
         || axiosRetry.isNetworkError(error)
         || [408, 429].includes(error?.response?.status)
@@ -120,6 +121,7 @@ const Util = function () {
 
             axiosRetry(uploadClient, {
                 retries: 4,
+                shouldResetTimeout: true,
                 retryDelay: (retryCount) => retryCount * 1000,
                 retryCondition: (error) => {
                     const status = error?.response?.status

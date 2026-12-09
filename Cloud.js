@@ -124,6 +124,10 @@ const Cloud = function (accessToken, apiEndpoint = backendURL) {
         return api('/checkToken', {}, {}, {}, 3)
     }
 
+    function getProfile() {
+        return api('/api/v3/profile', {}, {}, {}, 3)
+    }
+
 
     function getDomainTarget(domainName) {
         return api('/api/v3/getDomainTarget', {
@@ -243,6 +247,7 @@ const Cloud = function (accessToken, apiEndpoint = backendURL) {
         cloudStatus: cloudStatus,
         getUploadURL: getUploadURL,
         checkToken: checkToken,
+        getProfile: getProfile,
     }
 }
 
